@@ -65,9 +65,11 @@ Every answer comes with a link that opens the same moment on
 
 > When are Parker Solar Probe and Solar Orbiter next radially aligned within 10°?
 
-<div class="hf-demo" markdown>
-![The align command finds the next Parker Solar Probe and Solar Orbiter alignment, 1 December 2026, 18:00 UTC, 6.2 degrees apart; its link opens the same moment on HelioFleet.](demo.gif)
+<div class="hf-demo">
+<video src="demo.mp4" poster="demo-poster.jpg" width="960" height="540" autoplay muted loop playsinline controls
+  aria-label="The align command finds the next Parker Solar Probe and Solar Orbiter alignment, 1 December 2026, 18:00 UTC, 6.2 degrees apart; its link opens the same moment on HelioFleet."></video>
 </div>
+<script>if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll(".hf-demo video").forEach((v) => { v.removeAttribute("autoplay"); v.pause(); });</script>
 
 === "Command line"
 

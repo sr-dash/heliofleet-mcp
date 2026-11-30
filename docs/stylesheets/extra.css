@@ -88,7 +88,11 @@
 }
 
 /* The demo animation */
-.hf-demo img {
+.hf-demo img,
+.hf-demo video {
+  display: block;
+  width: 100%;
+  height: auto;
   border-radius: 0.6rem;
   box-shadow: 0 6px 24px rgba(15, 23, 42, 0.25);
 }
@@ -100,3 +104,11 @@
 .md-typeset .doc-heading code {
   font-weight: 600;
 }
+
+/* Footer text at full contrast (the theme default is just under 4.5:1) */
+.md-copyright, .md-copyright__highlight { color: rgba(255, 255, 255, 0.82); }
+.md-copyright a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Links inside running text are underlined, not told apart by colour alone */
+.md-typeset p a:not(.md-button),
+.md-typeset li a:not(.md-button) { text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
