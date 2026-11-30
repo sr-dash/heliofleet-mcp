@@ -1,5 +1,5 @@
 ---
-description: "Where heliophysics spacecraft are, when they line up and where they connect to the Sun: an MCP server, a JSON command line and a Python API on JPL Horizons and PFSS data."
+description: "Where heliophysics spacecraft are, when they line up and where they connect to the Sun: an MCP server, JSON command line and Python API."
 hide:
   - navigation
   - toc

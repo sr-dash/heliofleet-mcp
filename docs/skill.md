@@ -1,5 +1,5 @@
 ---
-description: "Install the heliofleet Agent Skill so any assistant that reads Agent Skills answers spacecraft-geometry questions with the heliofleet-mcp command line, no MCP set-up needed."
+description: "Install the heliofleet Agent Skill so assistants that read Agent Skills answer spacecraft-geometry questions with the heliofleet-mcp CLI."
 ---
 
 # Skill and plugins

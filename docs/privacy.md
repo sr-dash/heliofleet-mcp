@@ -1,5 +1,6 @@
 ---
-description: "Privacy policy for heliofleet-mcp, its skill and plugins, and this documentation site: what is collected (nothing by the tools), what is downloaded, and what the website measures."
+description: "Privacy policy for heliofleet-mcp, its skill, plugins and docs: the tools collect nothing; what they download and what the website measures."
+title: "Privacy policy"
 ---
 
 # Privacy

@@ -1,5 +1,6 @@
 ---
-description: "Use heliofleet-mcp from Python: Fleet and HelioField return positions, alignment windows, viewing geometry and magnetic connectivity as plain dictionaries with links."
+description: "Use heliofleet-mcp from Python: Fleet and HelioField return positions, alignments, viewing geometry and connectivity as dictionaries with links."
+title: "Python API guide"
 ---
 
 # Python

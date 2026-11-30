@@ -1,5 +1,5 @@
 ---
-description: "How heliofleet-mcp computes positions, Stonyhurst and Carrington coordinates, Parker-spiral footpoints and alignment windows, and how it is checked against SunPy and Horizons."
+description: "How heliofleet-mcp computes positions, solar coordinates, Parker-spiral footpoints and alignment windows, checked against SunPy and Horizons."
 ---
 
 # Methods and data

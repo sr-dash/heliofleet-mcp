@@ -1,5 +1,5 @@
 ---
-description: "Install heliofleet-mcp with uvx or pip, connect it to any MCP client with one mcpServers entry, and set the data source, cache and plugins with environment variables."
+description: "Install heliofleet-mcp with uvx or pip, connect it to an MCP client with one mcpServers entry, and set data source and cache options."
 ---
 
 # Getting started

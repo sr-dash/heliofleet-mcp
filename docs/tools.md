@@ -1,5 +1,5 @@
 ---
-description: "The eleven heliofleet-mcp tools: spacecraft positions, fleet state, radial alignments, quadratures, conjunctions, events, viewing geometry and PFSS magnetic connectivity."
+description: "The fifteen heliofleet-mcp tools: positions, trajectories, alignments, events, viewing geometry, observations and PFSS magnetic connectivity."
 ---
 
 # MCP tools

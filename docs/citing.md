@@ -1,5 +1,6 @@
 ---
 description: "How to cite heliofleet-mcp (Zenodo DOI 10.5281/zenodo.24409982) together with the HelioFleet ephemerides and HelioField coronal-field data it reads."
+title: "How to cite"
 ---
 
 # Citing

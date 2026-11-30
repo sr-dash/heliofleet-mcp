@@ -1,5 +1,5 @@
 ---
-description: "API reference for heliofleet_mcp.observations: search IRIS, Hinode/EIS, DKIST, Solar Orbiter and sounding-rocket observation footprints, and HelioFleet's list of coordinated observations."
+description: "API reference for heliofleet_mcp.observations: search IRIS, EIS, DKIST, Solar Orbiter and rocket observation footprints and coordinated sets."
 ---
 
 ::: heliofleet_mcp.observations

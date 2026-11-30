@@ -1,5 +1,14 @@
 {% extends "base.html" %}
 
+{#- The home page title says what the package is; other pages keep "Page - heliofleet-mcp". -#}
+{% block htmltitle %}
+  {%- if page and page.is_homepage -%}
+    <title>heliofleet-mcp: heliophysics spacecraft geometry</title>
+  {%- else -%}
+    {{ super() }}
+  {%- endif -%}
+{% endblock %}
+
 {#- Discoverability: Search Console, keywords, Open Graph, Twitter cards, llms.txt and JSON-LD.
     Material already writes the title, description, canonical URL, author, sitemap and analytics. -#}
 {% block extrahead %}

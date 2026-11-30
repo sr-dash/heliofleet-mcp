@@ -1,5 +1,5 @@
 ---
-description: "Ask one question from the shell and get JSON: next Parker and Solar Orbiter alignment, positions, B0 and L0, events and magnetic connectivity with uvx heliofleet-mcp."
+description: "Ask one question from the shell and get JSON: alignments, positions, B0 and L0, events and magnetic connectivity with uvx heliofleet-mcp."
 ---
 
 # Command line
