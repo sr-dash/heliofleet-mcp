@@ -8,7 +8,7 @@ repo_url: https://github.com/sr-dash/heliofleet-mcp
 repo_name: sr-dash/heliofleet-mcp
 edit_uri: edit/main/docs/
 copyright: >-
-  Copyright &copy; 2026 Soumyaranjan Dash, National Solar Observatory · MIT licence ·
+  Copyright &copy; 2026 <a href="https://sr-dash.github.io/">Soumyaranjan Dash</a>, National Solar Observatory · MIT licence ·
   <a href="https://doi.org/10.5281/zenodo.24409982">doi:10.5281/zenodo.24409982</a>
 
 theme:
@@ -97,6 +97,9 @@ extra:
       link: https://sr-dash.github.io/heliofleet/
     - icon: material/magnet
       link: https://sr-dash.github.io/heliofield/
+    - icon: material/home
+      link: https://sr-dash.github.io/
+      name: Soumyaranjan Dash
 
 nav:
   - Home: index.md
