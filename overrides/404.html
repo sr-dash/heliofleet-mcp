@@ -1,0 +1,33 @@
+{% extends "main.html" %}
+
+{% block htmltitle %}<title>Page not found · {{ config.site_name }}</title>{% endblock %}
+
+{% block extrahead %}
+  {{ super() }}
+  <meta name="robots" content="noindex, follow">
+  <script>
+    // GitHub Pages serves this page for any missing address under the docs.
+    // A link pasted with punctuation after it ("…/heliofleet-mcp/):") reaches
+    // it too: drop the punctuation and go to the address that was meant.
+    (function () {
+      var p = decodeURIComponent(location.pathname), c = p.replace(/[)\]}>'"`.,:;!?\s]+$/, "");
+      if (c && c !== p) {
+        if (!/\/$/.test(c) && !/\.\w+$/.test(c)) c += "/";
+        location.replace(c + location.search + location.hash);
+      }
+    })();
+  </script>
+{% endblock %}
+
+{% block content %}
+  <h1>This page doesn&rsquo;t exist</h1>
+  <p>The address you followed has moved, or was never here. One of these is probably what you were looking for.</p>
+  <ul>
+    <li><a href="{{ config.site_url }}">heliofleet-mcp</a>: overview and installation</li>
+    <li><a href="{{ config.site_url }}getting-started/">Getting started</a>: connect it to your client</li>
+    <li><a href="{{ config.site_url }}tools/">MCP tools</a>: what each tool does</li>
+    <li><a href="{{ config.site_url }}command-line/">Command line</a> and <a href="{{ config.site_url }}python/">Python</a></li>
+    <li><a href="{{ config.site_url }}api/">API reference</a></li>
+    <li><a href="https://sr-dash.github.io/heliofleet/">HelioFleet</a> and <a href="https://sr-dash.github.io/heliofield/">HelioField</a>, the sites behind it</li>
+  </ul>
+{% endblock %}
